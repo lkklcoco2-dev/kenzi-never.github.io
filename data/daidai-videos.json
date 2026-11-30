@@ -1,5 +1,60 @@
 [
   {
+    "youtubeId": "VYX68pgNY2g",
+    "date": "2026.11.30",
+    "dateIso": "2026-11-30",
+    "title": "呆呆羊的憂鬱星期一",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "source": "https://www.youtube.com/shorts/VYX68pgNY2g",
+    "description": "跟著呆呆羊度過週一早晨。",
+    "observedAt": "2026-11-30",
+    "featured": true
+  },
+  {
+    "youtubeId": "G8F0YSkjdOw",
+    "date": "2026.11.27",
+    "dateIso": "2026-11-27",
+    "title": "呆呆羊深夜食堂 - 薑母鴨",
+    "type": "深夜食堂・YouTube Shorts",
+    "source": "https://www.youtube.com/shorts/G8F0YSkjdOw",
+    "description": "今晚的深夜食堂端上一鍋薑母鴨。",
+    "observedAt": "2026-11-30",
+    "featured": true
+  },
+  {
+    "youtubeId": "IKU8-scBPr4",
+    "date": "2026.11.26",
+    "dateIso": "2026-11-26",
+    "title": "2027 呆呆羊愉快日常桌曆",
+    "type": "呆呆羊桌曆・YouTube Shorts",
+    "source": "https://www.youtube.com/shorts/IKU8-scBPr4",
+    "description": "看看 2027 呆呆羊桌曆的第二波預售短片。",
+    "observedAt": "2026-11-30",
+    "featured": true
+  },
+  {
+    "youtubeId": "FVMBHghkqS0",
+    "date": "2026.11.26",
+    "dateIso": "2026-11-26",
+    "title": "呆呆羊深夜食堂 - 台式蛋塔",
+    "type": "深夜食堂・YouTube Shorts",
+    "source": "https://www.youtube.com/shorts/FVMBHghkqS0",
+    "description": "今晚的甜點是台式蛋塔。",
+    "observedAt": "2026-11-30",
+    "featured": true
+  },
+  {
+    "youtubeId": "jPU-gTwWeXY",
+    "date": "2026.11.25",
+    "dateIso": "2026-11-25",
+    "title": "呆呆羊深夜食堂 - 巧克力捲",
+    "type": "深夜食堂・YouTube Shorts",
+    "source": "https://www.youtube.com/shorts/jPU-gTwWeXY",
+    "description": "跟著呆呆羊享用巧克力捲。",
+    "observedAt": "2026-11-30",
+    "featured": true
+  },
+  {
     "youtubeId": "QM5FKPYNNSA",
     "date": "2026.11.24",
     "dateIso": "2026-11-24",
