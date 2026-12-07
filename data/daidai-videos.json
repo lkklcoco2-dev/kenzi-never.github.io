@@ -1,14 +1,110 @@
 [
   {
-    "youtubeId": "azvuKeVw99U",
+    "date": "2026.12.07",
+    "dateIso": "2026-12-07",
+    "title": "呆呆羊的社畜日常｜星期一症候群",
+    "type": "呆呆羊日常・Instagram Reel",
+    "description": "早餐有奶茶和肉包。走到公司門口，呆呆羊還是忍不住嘆一句「仕事に行きたくない」。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/DgoBbgDyykh/",
+    "platform": "instagram",
+    "featured": true
+  },
+  {
+    "date": "2026.12.05",
+    "dateIso": "2026-12-05",
+    "title": "呆呆羊深夜食堂｜日式烤雞肉串",
+    "type": "深夜食堂・Instagram Reel",
+    "description": "妹妹端上香噴噴的焼き鳥。趁老闆來電前，先學一句「いい匂い」。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/DgkazX0KEg_/",
+    "platform": "instagram",
+    "featured": true
+  },
+  {
+    "date": "2026.12.04",
+    "dateIso": "2026-12-04",
+    "title": "呆呆羊愉快日常｜偷偷吃比薩",
+    "type": "呆呆羊日常・Instagram Reel",
+    "description": "趁妹妹回家前偷吃比薩，門外一有聲音，呆呆羊就停住不敢嚼。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/DgjVkG6uYci/",
+    "platform": "instagram",
+    "featured": true
+  },
+  {
+    "date": "2026.12.04",
+    "dateIso": "2026-12-04",
+    "title": "呆呆羊的社畜日常｜星期五最恐怖的聲音",
+    "type": "呆呆羊日常・Instagram Reel",
+    "description": "三個人都在等下班，慣老闆卻挑這個時候宣布今晚要開會。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/Dghd-behTBq/",
+    "platform": "instagram",
+    "featured": true
+  },
+  {
+    "date": "2026.12.05",
+    "dateIso": "2026-12-05",
+    "title": "呆呆羊｜巨人國奇遇記",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "description": "變小的呆呆羊為了守住比薩，召喚小山雀幫忙逃離巨人國。",
+    "observedAt": "2026-12-07",
+    "youtubeId": "SDzoR52NPts",
+    "source": "https://www.youtube.com/shorts/SDzoR52NPts",
+    "featured": true
+  },
+  {
+    "date": "2026.12.04",
+    "dateIso": "2026-12-04",
+    "title": "呆呆羊深夜食堂｜花生糖與紅茶",
+    "type": "深夜食堂・YouTube Shorts",
+    "description": "妹妹端上花生糖和紅茶，示範怎麼用「一緒にお茶しない？」邀人喝茶。",
+    "observedAt": "2026-12-07",
+    "youtubeId": "foXi_Mmjnek",
+    "source": "https://www.youtube.com/shorts/foXi_Mmjnek",
+    "featured": true
+  },
+  {
+    "date": "2026.12.04",
+    "dateIso": "2026-12-04",
+    "title": "呆呆羊深夜食堂｜回家吃奶油燉菜",
+    "type": "深夜食堂・Instagram Reel",
+    "description": "妹妹用一鍋熱騰騰的燉菜和一句「おかえり」迎接下班的呆呆羊。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/Dgh15uuO31w/",
+    "platform": "instagram"
+  },
+  {
+    "date": "2026.12.03",
+    "dateIso": "2026-12-03",
+    "title": "呆呆羊的社畜日常｜肉羹麵與魚酥麵",
+    "type": "呆呆羊日常・Instagram Reel",
+    "description": "午休先吃碗熱麵，下午的工作就交給下午的自己。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/DggyAVnsyBv/",
+    "platform": "instagram"
+  },
+  {
+    "date": "2026.12.03",
+    "dateIso": "2026-12-03",
+    "title": "呆呆羊上班日常｜星期五的摩斯早餐",
+    "type": "呆呆羊日常・Instagram Reel",
+    "description": "呆呆羊和同事用一頓摩斯早餐，提前培養迎接週末的心情。",
+    "observedAt": "2026-12-07",
+    "source": "https://www.instagram.com/kenzi_never/reel/DggWGcoM1p_/",
+    "platform": "instagram"
+  },
+  {
     "date": "2026.12.02",
     "dateIso": "2026-12-02",
     "title": "呆呆羊的社畜日常｜捷運通勤",
-    "type": "呆呆羊日常・YouTube Shorts",
-    "source": "https://www.youtube.com/shorts/azvuKeVw99U",
+    "type": "呆呆羊日常・Instagram Reel",
+    "source": "https://www.instagram.com/kenzi_never/reel/DgbKReghwn1/",
     "description": "一手拿公事包、一手護早餐。通勤尖峰別的都能擠，早餐絕對不能扁。",
     "observedAt": "2026-12-02",
-    "featured": true
+    "featured": true,
+    "platform": "instagram"
   },
   {
     "youtubeId": "JVDDDwJtO9E",
@@ -121,17 +217,6 @@
     "featured": true
   },
   {
-    "date": "2026.11.24",
-    "dateIso": "2026-11-24",
-    "title": "呆呆羊深夜食堂 - 巧克力布丁蛋糕捲",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "用「ぷるぷる」形容布丁的彈性，用「ふわふわ」形容蛋糕的蓬鬆，再用「なめらか」描述滑順的口感。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgIGusJBeu-/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25",
-    "featured": true
-  },
-  {
     "youtubeId": "fbrJsgjv4pg",
     "date": "2026.11.23",
     "dateIso": "2026-11-23",
@@ -141,26 +226,6 @@
     "description": "今晚的深夜食堂上桌的是漢堡排。",
     "observedAt": "2026-11-25",
     "featured": true
-  },
-  {
-    "date": "2026.11.23",
-    "dateIso": "2026-11-23",
-    "title": "呆呆羊深夜食堂 - 熔岩巧克力布朗尼",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "看巧克力內餡流出的樣子，學「とろっとしてる」「焼きたて」和「～にぴったり」。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgFhKbchcEq/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
-  },
-  {
-    "date": "2026.11.22",
-    "dateIso": "2026-11-22",
-    "title": "呆呆羊深夜食堂 - 鮮蝦海鮮烏龍麵",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "跟著呆呆羊從剝蝦、去腸線做到熬高湯，學「背わたを取る」和「だしを取る」。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgC9jX4BIfr/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
   },
   {
     "youtubeId": "0tTv56h7nY0",
@@ -195,26 +260,6 @@
     "featured": true
   },
   {
-    "date": "2026.11.20",
-    "dateIso": "2026-11-20",
-    "title": "呆呆羊深夜食堂 - 番茄養生牛肉麵",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "從慢燉番茄牛肉到趁熱開動，練習「じっくり煮込む」「味が染み込む」和「～うちに」。",
-    "source": "https://www.instagram.com/kenzi_never/reel/Df9yxeBBGmV/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
-  },
-  {
-    "date": "2026.11.19",
-    "dateIso": "2026-11-19",
-    "title": "呆呆羊深夜食堂 - 雙口味蛋餅",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊和妹妹煎起司與培根蛋餅，練習用「チーズが伸びる」說起司牽絲。",
-    "source": "https://www.instagram.com/kenzi_never/reel/Df7ODvZBJ2M/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
-  },
-  {
     "date": "2026.11.19",
     "dateIso": "2026-11-19",
     "title": "呆呆羊的便當午餐",
@@ -245,16 +290,6 @@
     "observedAt": "2026-11-20"
   },
   {
-    "date": "2026.11.18",
-    "dateIso": "2026-11-18",
-    "title": "呆呆羊深夜食堂 - 台式燒餅油條",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "從剛炸好的油條與熱燒餅，學會用「サクサク」描述酥脆，用「ふんわり」描述鬆軟。",
-    "source": "https://www.instagram.com/kenzi_never/reel/Df4qaBuB7iH/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
-  },
-  {
     "youtubeId": "of8CjLuAqp4",
     "date": "2026.11.18",
     "dateIso": "2026-11-18",
@@ -263,16 +298,6 @@
     "source": "https://www.youtube.com/shorts/of8CjLuAqp4",
     "description": "今晚的甜點是提拿米蘇。",
     "observedAt": "2026-11-19"
-  },
-  {
-    "date": "2026.11.17",
-    "dateIso": "2026-11-17",
-    "title": "呆呆羊深夜食堂 - 香酥牛奶棒",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "比較一口咬下的「サクッ」與描述酥脆口感的「サクサク」，再認識較硬脆的「カリカリ」。",
-    "source": "https://www.instagram.com/kenzi_never/reel/Df2EXEmByle/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
   },
   {
     "youtubeId": "8fSLPKZiXsg",
@@ -285,16 +310,6 @@
     "observedAt": "2026-11-19"
   },
   {
-    "date": "2026.11.16",
-    "dateIso": "2026-11-16",
-    "title": "呆呆羊深夜食堂 - 香草卡士達泡芙",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "跟著呆呆羊擠泡芙內餡，練習用「たっぷり」形容卡士達餡裝得滿滿的。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DfzgxyGB7WD/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
-  },
-  {
     "youtubeId": "FrXT8OMChF4",
     "date": "2026.11.16",
     "dateIso": "2026-11-16",
@@ -303,16 +318,6 @@
     "source": "https://www.youtube.com/shorts/FrXT8OMChF4",
     "description": "跟著呆呆羊享用起司蛋糕。",
     "observedAt": "2026-11-20"
-  },
-  {
-    "date": "2026.11.14",
-    "dateIso": "2026-11-14",
-    "title": "呆呆羊深夜食堂 - 雙口味瑪德蓮",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "跟呆呆羊一起做原味與巧克力瑪德蓮，練習用「おいしそう」形容看起來很好吃的甜點。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DfuV_dkhjqr/",
-    "platform": "instagram",
-    "observedAt": "2026-11-15"
   },
   {
     "youtubeId": "-SO0HimxT4E",
@@ -335,16 +340,6 @@
     "dateIso": "2026-11-12"
   },
   {
-    "date": "2026.11.12",
-    "dateIso": "2026-11-12",
-    "title": "呆呆羊深夜食堂 - 古早味卡哩卡哩",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "從剛炸好的卡哩卡哩，認識日文形容不同脆感的擬態語。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DfpM-xphoRs/",
-    "platform": "instagram",
-    "observedAt": "2026-11-15"
-  },
-  {
     "youtubeId": "wdhOE6IX-VA",
     "title": "呆呆羊深夜食堂 - 威靈頓牛排",
     "type": "深夜食堂・YouTube Shorts",
@@ -353,16 +348,6 @@
     "observedAt": "2026-11-15",
     "date": "2026.11.11",
     "dateIso": "2026-11-11"
-  },
-  {
-    "date": "2026.11.11",
-    "dateIso": "2026-11-11",
-    "title": "呆呆羊深夜食堂 - 藥膳香菇雞湯",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "從一碗熱雞湯，分辨「變暖」和「把東西加熱」的日文說法。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DfmoMkMhSfB/",
-    "platform": "instagram",
-    "observedAt": "2026-11-15"
   },
   {
     "youtubeId": "8vqlvhjr0Tg",
@@ -383,16 +368,6 @@
     "observedAt": "2026-11-15",
     "date": "2026.11.09",
     "dateIso": "2026-11-09"
-  },
-  {
-    "date": "2026.11.09",
-    "dateIso": "2026-11-09",
-    "title": "呆呆羊深夜食堂 - 起司瀑布炸雞",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "跟著呆呆羊做唐揚雞，練習形容融化的起司與酥脆的炸衣。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DfheqZ8h3z3/",
-    "platform": "instagram",
-    "observedAt": "2026-11-15"
   },
   {
     "youtubeId": "z6hsGozsl34",
@@ -595,16 +570,6 @@
     "type": "深夜食堂・Instagram Reel",
     "description": "呆呆羊與夥伴們的「巧克力蛋糕捲」料理小故事，前往 Instagram 欣賞完整影片。",
     "source": "https://www.instagram.com/kenzi_never/reel/DepGqrTBcMz/",
-    "platform": "instagram",
-    "observedAt": "2026-10-20"
-  },
-  {
-    "date": "2026.10.17",
-    "dateIso": "2026-10-17",
-    "title": "呆呆羊深夜食堂 - 花生芋圓湯",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊與夥伴們的「花生芋圓湯」料理小故事，前往 Instagram 欣賞完整影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DemaGCMP6bF/",
     "platform": "instagram",
     "observedAt": "2026-10-20"
   },
