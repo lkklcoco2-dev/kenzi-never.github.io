@@ -1,46 +1,11 @@
 [
   {
-    "date": "2026.12.07",
-    "dateIso": "2026-12-07",
     "title": "呆呆羊的社畜日常｜星期一症候群",
-    "type": "呆呆羊日常・Instagram Reel",
     "description": "早餐有奶茶和肉包。走到公司門口，呆呆羊還是忍不住嘆一句「仕事に行きたくない」。",
     "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgoBbgDyykh/",
-    "platform": "instagram",
-    "featured": true
-  },
-  {
-    "date": "2026.12.05",
-    "dateIso": "2026-12-05",
-    "title": "呆呆羊深夜食堂｜日式烤雞肉串",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "妹妹端上香噴噴的焼き鳥。趁老闆來電前，先學一句「いい匂い」。",
-    "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgkazX0KEg_/",
-    "platform": "instagram",
-    "featured": true
-  },
-  {
-    "date": "2026.12.04",
-    "dateIso": "2026-12-04",
-    "title": "呆呆羊愉快日常｜偷偷吃比薩",
-    "type": "呆呆羊日常・Instagram Reel",
-    "description": "趁妹妹回家前偷吃比薩，門外一有聲音，呆呆羊就停住不敢嚼。",
-    "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgjVkG6uYci/",
-    "platform": "instagram",
-    "featured": true
-  },
-  {
-    "date": "2026.12.04",
-    "dateIso": "2026-12-04",
-    "title": "呆呆羊的社畜日常｜星期五最恐怖的聲音",
-    "type": "呆呆羊日常・Instagram Reel",
-    "description": "三個人都在等下班，慣老闆卻挑這個時候宣布今晚要開會。",
-    "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/Dghd-behTBq/",
-    "platform": "instagram",
+    "youtubeId": "bXYizaQ5Lrs",
+    "source": "https://www.youtube.com/shorts/bXYizaQ5Lrs",
+    "type": "呆呆羊日常・YouTube Shorts",
     "featured": true
   },
   {
@@ -55,6 +20,15 @@
     "featured": true
   },
   {
+    "title": "呆呆羊愉快日常｜偷偷吃比薩",
+    "description": "趁妹妹回家前偷吃比薩，門外一有聲音，呆呆羊就停住不敢嚼。",
+    "observedAt": "2026-12-07",
+    "youtubeId": "CNagcXfgaKQ",
+    "source": "https://www.youtube.com/shorts/CNagcXfgaKQ",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "featured": true
+  },
+  {
     "date": "2026.12.04",
     "dateIso": "2026-12-04",
     "title": "呆呆羊深夜食堂｜花生糖與紅茶",
@@ -66,45 +40,42 @@
     "featured": true
   },
   {
-    "date": "2026.12.04",
-    "dateIso": "2026-12-04",
-    "title": "呆呆羊深夜食堂｜回家吃奶油燉菜",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "妹妹用一鍋熱騰騰的燉菜和一句「おかえり」迎接下班的呆呆羊。",
+    "title": "呆呆羊的社畜日常｜星期五最恐怖的聲音",
+    "description": "三個人都在等下班，慣老闆卻挑這個時候宣布今晚要開會。",
     "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/Dgh15uuO31w/",
-    "platform": "instagram"
+    "youtubeId": "Lj9UEzEKy4Q",
+    "source": "https://www.youtube.com/shorts/Lj9UEzEKy4Q",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "featured": true
   },
   {
-    "date": "2026.12.03",
-    "dateIso": "2026-12-03",
     "title": "呆呆羊的社畜日常｜肉羹麵與魚酥麵",
-    "type": "呆呆羊日常・Instagram Reel",
     "description": "午休先吃碗熱麵，下午的工作就交給下午的自己。",
     "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/DggyAVnsyBv/",
-    "platform": "instagram"
+    "youtubeId": "Th8na036SeU",
+    "source": "https://www.youtube.com/shorts/Th8na036SeU",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "featured": true
   },
   {
-    "date": "2026.12.03",
-    "dateIso": "2026-12-03",
     "title": "呆呆羊上班日常｜星期五的摩斯早餐",
-    "type": "呆呆羊日常・Instagram Reel",
     "description": "呆呆羊和同事用一頓摩斯早餐，提前培養迎接週末的心情。",
     "observedAt": "2026-12-07",
-    "source": "https://www.instagram.com/kenzi_never/reel/DggWGcoM1p_/",
-    "platform": "instagram"
+    "youtubeId": "mvVnwHtHtMo",
+    "source": "https://www.youtube.com/shorts/mvVnwHtHtMo",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "featured": true
   },
   {
+    "youtubeId": "azvuKeVw99U",
     "date": "2026.12.02",
     "dateIso": "2026-12-02",
     "title": "呆呆羊的社畜日常｜捷運通勤",
-    "type": "呆呆羊日常・Instagram Reel",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgbKReghwn1/",
+    "type": "呆呆羊日常・YouTube Shorts",
+    "source": "https://www.youtube.com/shorts/azvuKeVw99U",
     "description": "一手拿公事包、一手護早餐。通勤尖峰別的都能擠，早餐絕對不能扁。",
     "observedAt": "2026-12-02",
-    "featured": true,
-    "platform": "instagram"
+    "featured": true
   },
   {
     "youtubeId": "JVDDDwJtO9E",
@@ -239,16 +210,6 @@
     "featured": true
   },
   {
-    "date": "2026.11.21",
-    "dateIso": "2026-11-21",
-    "title": "羊吉拉 vs 狐多拉",
-    "type": "呆呆羊小劇場・Instagram Reel",
-    "description": "到 Instagram 看呆呆羊的怪獸對決小劇場。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DgAXkY6M9z2/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
-  },
-  {
     "youtubeId": "NA-B2ognG-A",
     "date": "2026.11.20",
     "dateIso": "2026-11-20",
@@ -258,16 +219,6 @@
     "description": "跟著呆呆羊享用日式奶油燉菜。",
     "observedAt": "2026-11-25",
     "featured": true
-  },
-  {
-    "date": "2026.11.19",
-    "dateIso": "2026-11-19",
-    "title": "呆呆羊的便當午餐",
-    "type": "呆呆羊日常・Instagram Reel",
-    "description": "午休時間到了，呆呆羊在辦公室享用便當。",
-    "source": "https://www.instagram.com/kenzi_never/reel/Df6STsdN8D1/",
-    "platform": "instagram",
-    "observedAt": "2026-11-25"
   },
   {
     "youtubeId": "wHTQl64Xn1I",
@@ -564,46 +515,6 @@
     "description": "在 YouTube 欣賞「日式炸豬排三明治」完整短片。"
   },
   {
-    "date": "2026.10.19",
-    "dateIso": "2026-10-19",
-    "title": "呆呆羊深夜食堂 - 巧克力蛋糕捲",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊與夥伴們的「巧克力蛋糕捲」料理小故事，前往 Instagram 欣賞完整影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DepGqrTBcMz/",
-    "platform": "instagram",
-    "observedAt": "2026-10-20"
-  },
-  {
-    "date": "2026.10.16",
-    "dateIso": "2026-10-16",
-    "title": "呆呆羊深夜食堂 - 日式漢堡排",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊與夥伴們的「日式漢堡排」料理小故事，前往 Instagram 欣賞完整影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DejxVRNhQAe/",
-    "platform": "instagram",
-    "observedAt": "2026-10-20"
-  },
-  {
-    "date": "2026.10.15",
-    "dateIso": "2026-10-15",
-    "title": "呆呆羊深夜食堂 - 日式奶油燉菜",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊與夥伴們的「日式奶油燉菜」料理小故事，前往 Instagram 欣賞完整影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DehMtWdNw-X/",
-    "platform": "instagram",
-    "observedAt": "2026-10-20"
-  },
-  {
-    "date": "2026.10.14",
-    "dateIso": "2026-10-14",
-    "title": "呆呆羊深夜食堂 - 壽喜燒",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊與夥伴們的「壽喜燒」料理小故事，前往 Instagram 欣賞完整影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/Deeka7PvsWk/",
-    "platform": "instagram",
-    "observedAt": "2026-10-20"
-  },
-  {
     "date": "",
     "title": "呆呆羊深夜食堂 - 奶油味噌燒烏龍＋炙燒明太子馬鈴薯",
     "type": "深夜食堂・YouTube Shorts",
@@ -736,36 +647,6 @@
     "thumbnail": "https://i.ytimg.com/vi/mBMM59oS9sg/hqdefault.jpg"
   },
   {
-    "date": "2026.10.10",
-    "dateIso": "2026-10-10",
-    "title": "呆呆羊深夜食堂 - 絲瓜獅子頭",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊深夜食堂推出「絲瓜獅子頭」，前往 Instagram 欣賞完整料理影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DeUOtX4tgDU/",
-    "platform": "instagram",
-    "observedAt": "2026-10-11"
-  },
-  {
-    "date": "2026.10.09",
-    "dateIso": "2026-10-09",
-    "title": "呆呆羊深夜食堂 - 紅油抄手＋酸辣湯",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊深夜食堂推出「紅油抄手＋酸辣湯」，前往 Instagram 欣賞完整料理影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DeRzFJEpxG2/",
-    "platform": "instagram",
-    "observedAt": "2026-10-11"
-  },
-  {
-    "date": "2026.10.08",
-    "dateIso": "2026-10-08",
-    "title": "呆呆羊深夜食堂 - 威靈頓牛排",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊深夜食堂推出「威靈頓牛排」，前往 Instagram 欣賞完整料理影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DePKkcQOCfj/",
-    "platform": "instagram",
-    "observedAt": "2026-10-11"
-  },
-  {
     "date": "",
     "title": "呆呆羊演唱系列 - 妹妹演唱",
     "type": "呆呆羊音樂影片",
@@ -830,36 +711,6 @@
     "dateStatus": "unverified",
     "observedAt": "2026-10-08",
     "thumbnail": "https://i.ytimg.com/vi/bzp8M5n-gWY/hqdefault.jpg"
-  },
-  {
-    "date": "2026.10.08",
-    "dateIso": "2026-10-08",
-    "title": "呆呆羊深夜食堂 - 豆皮烏龍麵",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊深夜食堂推出「豆皮烏龍麵」，前往 Instagram 欣賞完整料理影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DeMwhSeBSmX/",
-    "platform": "instagram",
-    "observedAt": "2026-10-08"
-  },
-  {
-    "date": "2026.10.06",
-    "dateIso": "2026-10-06",
-    "title": "呆呆羊深夜食堂 - 長崎蜂蜜蛋糕",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊深夜食堂推出「長崎蜂蜜蛋糕」，前往 Instagram 欣賞完整料理影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DeKD7lAhD6S/",
-    "platform": "instagram",
-    "observedAt": "2026-10-08"
-  },
-  {
-    "date": "2026.10.04",
-    "dateIso": "2026-10-04",
-    "title": "呆呆羊深夜食堂 - 韓式銅盤烤肉",
-    "type": "深夜食堂・Instagram Reel",
-    "description": "呆呆羊深夜食堂推出「韓式銅盤烤肉」，前往 Instagram 欣賞完整料理影片。",
-    "source": "https://www.instagram.com/kenzi_never/reel/DeEuZzSBd2V/",
-    "platform": "instagram",
-    "observedAt": "2026-10-08"
   },
   {
     "date": "",
