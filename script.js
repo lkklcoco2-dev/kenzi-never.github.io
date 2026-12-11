@@ -121,7 +121,7 @@ function renderVideos(expanded = false) {
       <div class="video-copy">
         <span class="video-meta">${item.date ? escapeHtml(item.date) + " · " : ""}${escapeHtml(item.type)}</span>
         <h3>${escapeHtml(item.title)}</h3>
-        <p>${escapeHtml(item.description)}</p>
+        ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ""}
         <a class="text-link" href="${escapeHtml(item.source || "https://www.youtube.com/watch?v=" + item.youtubeId)}" target="_blank" rel="noopener noreferrer">在 YouTube 觀看 ↗</a>
       </div>
     </article>
@@ -137,8 +137,8 @@ function renderVideos(expanded = false) {
 async function loadPreviewData() {
   try {
     const [lessonResponse, videoResponse] = await Promise.all([
-      fetch('data/lessons.json?v=20261207'),
-      fetch('data/daidai-videos.json?v=20261207-2')
+      fetch('data/lessons.json?v=20261212'),
+      fetch('data/daidai-videos.json?v=20261212')
     ]);
     if (!lessonResponse.ok || !videoResponse.ok) throw new Error('資料載入失敗');
     const lessons = await lessonResponse.json();
