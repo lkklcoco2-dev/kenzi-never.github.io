@@ -137,8 +137,8 @@ function renderVideos(expanded = false) {
 async function loadPreviewData() {
   try {
     const [lessonResponse, videoResponse] = await Promise.all([
-      fetch('data/lessons.json?v=20261218'),
-      fetch('data/daidai-videos.json?v=20261218')
+      fetch('data/lessons.json?v=20261221'),
+      fetch('data/daidai-videos.json?v=20261221')
     ]);
     if (!lessonResponse.ok || !videoResponse.ok) throw new Error('資料載入失敗');
     const lessons = await lessonResponse.json();
